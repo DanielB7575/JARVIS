@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS | Business Command Center</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+<aside class="sidebar">
+<h2>J.A.R.V.I.S.</h2>
+<p class="subtitle">BUSINESS COMMAND</p>
+
+<nav>
+<button class="nav-btn active" data-page="dashboard">Dashboard</button>
+<button class="nav-btn" data-page="inventory">Inventory</button>
+<button class="nav-btn" data-page="sales">Sales</button>
+</nav>
+
+<div class="system-status">
+<span class="status-dot"></span>
+SYSTEM ONLINE
+</div>
+</aside>
+
+<main class="main">
+<header>
+<div>
+<p class="eyebrow">BUSINESS MANAGEMENT</p>
+<h1 id="page-title">Dashboard</h1>
+</div>
+<div class="clock" id="clock">Loading...</div>
+</header>
+
+<section id="dashboard-page" class="page">
+<h2>Business overview</h2>
+<div class="stats">
+<div class="stat-card">
+<span>Inventory items</span>
+<strong id="item-count">0</strong>
+</div>
+<div class="stat-card">
+<span>Expected profit</span>
+<strong id="expected-profit">$0.00</strong>
+</div>
+<div class="stat-card">
+<span>Sales revenue</span>
+<strong id="sales-revenue">$0.00</strong>
+</div>
+<div class="stat-card">
+<span>Realized profit</span>
+<strong id="realized-profit">$0.00</strong>
+</div>
+</div>
+
+<div class="panel">
+<h2>JARVIS assistant</h2>
+<p>Welcome to your business command center.</p>
+<p id="assistant-message">Your inventory system is ready. Add your first item to begin.</p>
+</div>
+</section>
+
+<section id="inventory-page" class="page hidden">
+<div class="section-heading">
+<h2>Inventory management</h2>
+</div>
+
+<form id="inventory-form" class="panel form">
+<h3>Add an item</h3>
+
+<label for="item-name">Item name</label>
+<input id="item-name" type="text" placeholder="Example: Xbox controller" required maxlength="80">
+
+<label for="item-cost">Acquisition cost ($)</label>
+<input id="item-cost" type="number" min="0" step="0.01" placeholder="0.00" required>
+
+<label for="item-price">Expected selling price ($)</label>
+<input id="item-price" type="number" min="0" step="0.01" placeholder="30.00" required>
+
+<button type="submit" class="primary-btn">Add to inventory</button>
+</form>
+
+<div class="panel">
+<h3>Your inventory</h3>
+<div id="inventory-list" class="inventory-list">
+<p class="empty">No inventory items yet.</p>
+</div>
+</div>
+</section>
+
+<section id="sales-page" class="page hidden">
+<h2>Completed sales</h2>
+<div class="panel">
+<div id="sales-list">
+<p class="empty">No completed sales yet.</p>
+</div>
+</div>
+</section>
+
+<footer>JARVIS Business Systems | Personal Edition</footer>
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
